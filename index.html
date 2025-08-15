@@ -13,12 +13,9 @@
 </head>
 <body>
 
-  <!-- Global Particle Canvas -->
-  <canvas id="global-particles"></canvas>
-
   <!-- Navbar -->
   <nav class="navbar">
-    <div class="logo">Reflect Media</div>
+    <div class="logo"></div>
     <div class="hamburger" id="hamburger">
       <span></span>
       <span></span>
@@ -38,32 +35,36 @@
     <div class="hero-content">
       <h1 class="glow-heading">Reflect Media</h1>
       <p class="hero-subtitle">
-        We deliver innovative solutions, connecting businesses to their audience with content-based marketing.
+        We deliver innovative solutions, connecting businesses to their audience with cutting-edge digital experiences.
       </p>
       <a href="#contact" class="btn">Get in Touch</a>
     </div>
 
-    <!-- CEO Image -->
-    <div class="hero-bg">
+    <!-- Right side: CEO Image + Card -->
+    <div class="hero-right">
       <img src="ASSETS/CEO.jpeg" alt="CEO Image" class="ceo-img-full">
-    </div>
-
-    <!-- CEO Card -->
-    <div class="hero-ceo">
-      <div class="ceo-card">
-        <div class="ceo-bio">
-          <h3>JINSHAD</h3>
-          <h4>Founder & CEO</h4>
-          <p>"At Reflect Media, we empower businesses and customers with innovation and quality."</p>
+      <div class="hero-ceo">
+        <div class="ceo-card">
+          <div class="ceo-bio">
+            <h3>JINSHAD</h3>
+            <h4>Founder & CEO</h4>
+            <p>"We empower businesses and customers with innovation and creativity."</p>
+          </div>
         </div>
       </div>
     </div>
+
+    <!-- Digital Particles -->
+    <canvas id="digital-particles"></canvas>
   </section>
 
   <!-- About Section -->
   <section class="about" id="about">
     <h2>About Us</h2>
-    <p>At Reflect Media, we specialize in content-based marketing that transforms how businesses connect with their audiences. By crafting compelling, relevant, and value-driven content, we empower brands to engage, inform, and inspire their customers at every touchpoint. Our innovative strategies go beyond traditional advertising — we focus on creating meaningful experiences that build trust, loyalty, and measurable growth.</p>
+    <p>
+      At Reflect Media, we specialize in vibrant content-based marketing. Our strategies blend creativity, technology, and analytics to deliver experiences that captivate audiences and build brand loyalty. We go beyond conventional marketing, making every interaction exciting and meaningful.
+    </p>
+    <canvas class="particles-about"></canvas>
   </section>
 
   <!-- Magazine Section -->
@@ -83,6 +84,7 @@
         <h3>Innovation Weekly</h3>
       </div>
     </div>
+    <canvas class="particles-magazine"></canvas>
   </section>
 
   <!-- Services Section -->
@@ -91,20 +93,21 @@
     <div class="card-container">
       <div class="card floating-card">
         <img src="ASSETS/cdsser.png" alt="Content Marketing" loading="lazy">
-        <h3>Content Based Marketing</h3>
-        <p>We create and distribute valuable content to engage your audience, build trust, and drive action.</p>
+        <h3>Content Marketing</h3>
+        <p>Engage your audience with creative, relevant, and interactive content that drives results.</p>
       </div>
       <div class="card floating-card">
         <img src="ASSETS/serv2.jpeg" alt="Connecting Customers" loading="lazy">
         <h3>Connecting Customers</h3>
-        <p>We foster meaningful relationships by understanding and responding to customer needs, building loyalty.</p>
+        <p>We build strong, meaningful relationships by understanding customer needs and desires.</p>
       </div>
       <div class="card floating-card">
         <img src="ASSETS/serv3.jpeg" alt="Social Media Services" loading="lazy">
         <h3>Social Media Services</h3>
-        <p>We optimize your social presence with creative content and analytics to boost engagement and visibility.</p>
+        <p>Boost engagement and visibility with creative social campaigns and insightful analytics.</p>
       </div>
     </div>
+    <canvas class="particles-services"></canvas>
   </section>
 
   <!-- Feedback Section -->
@@ -115,19 +118,20 @@
         <img src="ASSETS/cust.jpeg" alt="Vishnu Prakash" loading="lazy">
         <h3>Vishnu Prakash</h3>
         <h5>CEO of Oquilix</h5>
-        <p>"Working with Reflect Media transformed our online presence. Innovative, results-driven, highly recommended!"</p>
+        <p>"Reflect Media transformed our digital presence. Creative and results-driven!"</p>
       </div>
       <div class="card floating-card">
         <img src="ASSETS/cust2.jpeg" alt="Sandeep P" loading="lazy">
         <h3>Sandeep P</h3>
-        <p>"Extremely impressed with the professionalism and dedication of the team. A game-changer for our business!"</p>
+        <p>"Professional and highly creative team. Our online presence skyrocketed!"</p>
       </div>
       <div class="card floating-card">
         <img src="ASSETS/custtr.jpeg" alt="Shakir Hussain" loading="lazy">
         <h3>Shakir Hussain</h3>
-        <p>"The team brought our ideas to life with creativity and skill. The final product exceeded expectations!"</p>
+        <p>"Ideas brought to life with incredible creativity. Exceeded expectations!"</p>
       </div>
     </div>
+    <canvas class="particles-feedback"></canvas>
   </section>
 
   <!-- Contact Section -->
@@ -149,6 +153,7 @@
         <button type="submit">Send Message</button>
       </form>
     </div>
+    <canvas class="particles-contact"></canvas>
   </section>
 
   <!-- Footer -->
