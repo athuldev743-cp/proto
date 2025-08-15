@@ -1,16 +1,18 @@
-// Hamburger Menu
+// ------------------- Hamburger Menu -------------------
 const hamburger = document.getElementById('hamburger');
 const navLinks = document.getElementById('nav-links');
 
 hamburger.addEventListener('click', () => {
-  navLinks.classList.toggle('show');
+  hamburger.classList.toggle('active'); // For animated X
+  navLinks.classList.toggle('active');  // Show/hide menu
 });
 
 // ------------------- Digital Particles Everywhere -------------------
 function initParticles(canvasSelector, color="#fffc00") {
   const canvas = document.querySelector(canvasSelector);
-  if(!canvas) return;
+  if (!canvas) return;
   const ctx = canvas.getContext('2d');
+
   let width = canvas.width = canvas.offsetWidth;
   let height = canvas.height = canvas.offsetHeight;
 
@@ -28,36 +30,36 @@ function initParticles(canvasSelector, color="#fffc00") {
   }
 
   function animate() {
-    ctx.clearRect(0,0,width,height);
+    ctx.clearRect(0, 0, width, height);
     particles.forEach(p => {
       ctx.beginPath();
-      ctx.arc(p.x, p.y, p.size, 0, Math.PI*2);
+      ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
       ctx.fillStyle = color;
       ctx.fill();
+
       p.x += p.vx;
       p.y += p.vy;
-      if(p.x<0 || p.x>width) p.vx*=-1;
-      if(p.y<0 || p.y>height) p.vy*=-1;
+
+      if (p.x < 0 || p.x > width) p.vx *= -1;
+      if (p.y < 0 || p.y > height) p.vy *= -1;
     });
     requestAnimationFrame(animate);
   }
 
   animate();
+
+  // Resize handler
   window.addEventListener('resize', () => {
     width = canvas.width = canvas.offsetWidth;
     height = canvas.height = canvas.offsetHeight;
   });
 }
 
-// Hero
-initParticles("#digital-particles", "#ff6f61");
-// About
-initParticles(".particles-about", "#fffc00");
-// Magazine
-initParticles(".particles-magazine", "#ff9472");
-// Services
-initParticles(".particles-services", "#ff00ff");
-// Feedback
-initParticles(".particles-feedback", "#00ffff");
-// Contact
-initParticles(".particles-contact", "#ffcc33");
+// ------------------- Initialize Particles -------------------
+// Make sure you have <canvas id="digital-particles"></canvas> etc. in HTML
+initParticles("#digital-particles", "#ff6f61");      // Hero
+initParticles(".particles-about", "#fffc00");        // About
+initParticles(".particles-magazine", "#ff9472");    // Magazine
+initParticles(".particles-services", "#ff00ff");    // Services
+initParticles(".particles-feedback", "#00ffff");    // Feedback
+initParticles(".particles-contact", "#ffcc33");     // Contact

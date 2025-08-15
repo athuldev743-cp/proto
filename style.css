@@ -55,15 +55,30 @@ body {
 .hamburger {
   display: none;
   flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 22px;
   cursor: pointer;
-  gap: 5px;
+  z-index: 1001;
 }
 
 .hamburger span {
-  width: 25px;
+  width: 100%;
   height: 3px;
   background: #fff;
   border-radius: 3px;
+  transition: 0.3s;
+}
+
+/* Hamburger animation to X */
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
 }
 
 /* ------------------- Hero Section ------------------- */
@@ -74,10 +89,9 @@ body {
   justify-content: space-between;
   padding: 60px 5%;
   position: relative;
-  background: linear-gradient(135deg, #0a0a0a, #1c1c1c, #000000); /* Sleek black gradient */
-  box-shadow: inset 0 0 50px rgba(255,255,255,0.05); /* subtle inner glow for depth */
+  background: linear-gradient(135deg, #0a0a0a, #1c1c1c, #000000);
+  box-shadow: inset 0 0 50px rgba(255,255,255,0.05);
 }
-
 
 .hero-content {
   flex: 1;
@@ -123,7 +137,6 @@ body {
   box-shadow: 0 0 25px #ff6f61, 0 0 40px #ffcc33;
 }
 
-/* Right side: CEO image + card */
 .hero-right {
   flex: 1;
   min-width: 300px;
@@ -201,7 +214,6 @@ p {
   line-height: 1.5;
 }
 
-/* Grids */
 .magazine-grid, .card-container {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -243,7 +255,6 @@ h3 {
 }
 
 /* ------------------- Modern Black Contact Section ------------------- */
-/* ------------------- Modern Contact Section ------------------- */
 .contact {
   position: relative;
   padding: 80px 5%;
@@ -274,7 +285,6 @@ h3 {
   z-index: 2;
 }
 
-/* Left Panel: Contact Info */
 .contact-info {
   flex: 1;
   min-width: 300px;
@@ -299,7 +309,6 @@ h3 {
   text-shadow: 0 0 5px #ff6f61;
 }
 
-/* Right Panel: Contact Form */
 .contact form {
   flex: 1;
   min-width: 300px;
@@ -366,15 +375,6 @@ h3 {
   z-index: 1;
 }
 
-/* Responsive */
-@media (max-width: 900px) {
-  .contact-container {
-    flex-direction: column;
-    gap: 30px;
-  }
-}
-
-
 /* Footer */
 footer {
   text-align: center;
@@ -395,4 +395,64 @@ canvas {
   z-index: 1;
 }
 
+/* ------------------- Responsive ------------------- */
+@media (max-width: 900px) {
+  .nav-links {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    height: 100vh;
+    width: 250px;
+    background: rgba(0,0,0,0.9);
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    transition: 0.3s;
+    z-index: 999;
+  }
 
+  .nav-links.active {
+    right: 0;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .contact-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .contact-info,
+  .contact form {
+    width: 100%;
+    padding: 20px;
+    box-shadow: 0 0 15px #ff6f61;
+  }
+
+  .contact h2 {
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+  }
+
+  .contact input,
+  .contact textarea,
+  .contact button {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 500px) {
+  .contact h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+  }
+
+  .contact input,
+  .contact textarea,
+  .contact button {
+    padding: 12px 15px;
+  }
+}
