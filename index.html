@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reflect Media</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Global Particle Canvas -->
+  <canvas id="global-particles"></canvas>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Reflect Media</div>
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#feedback">Customer Feedback</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1 class="glow-heading">Reflect Media</h1>
+      <p class="hero-subtitle">
+        We deliver innovative solutions, connecting businesses to their audience with content-based marketing.
+      </p>
+      <a href="#contact" class="btn">Get in Touch</a>
+    </div>
+
+    <!-- CEO Image -->
+    <div class="hero-bg">
+      <img src="ASSETS/CEO.jpeg" alt="CEO Image" class="ceo-img-full">
+    </div>
+
+    <!-- CEO Card -->
+    <div class="hero-ceo">
+      <div class="ceo-card">
+        <div class="ceo-bio">
+          <h3>JINSHAD</h3>
+          <h4>Founder & CEO</h4>
+          <p>"At Reflect Media, we empower businesses and customers with innovation and quality."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <p>At Reflect Media, we specialize in content-based marketing that transforms how businesses connect with their audiences. By crafting compelling, relevant, and value-driven content, we empower brands to engage, inform, and inspire their customers at every touchpoint. Our innovative strategies go beyond traditional advertising — we focus on creating meaningful experiences that build trust, loyalty, and measurable growth.</p>
+  </section>
+
+  <!-- Magazine Section -->
+  <section class="magazine" id="magazine">
+    <h2>Our Magazine</h2>
+    <div class="magazine-grid">
+      <div class="magazine-card floating-card">
+        <img src="ASSETS/mag1.jpeg" alt="Digital Trends 2025" loading="lazy">
+        <h3>Digital Trends 2025</h3>
+      </div>
+      <div class="magazine-card floating-card">
+        <img src="ASSETS/mag2.jpeg" alt="Marketing Insights" loading="lazy">
+        <h3>Marketing Insights</h3>
+      </div>
+      <div class="magazine-card floating-card">
+        <img src="ASSETS/mag3.jpeg" alt="Innovation Weekly" loading="lazy">
+        <h3>Innovation Weekly</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="card-container">
+      <div class="card floating-card">
+        <img src="ASSETS/cdsser.png" alt="Content Marketing" loading="lazy">
+        <h3>Content Based Marketing</h3>
+        <p>We create and distribute valuable content to engage your audience, build trust, and drive action.</p>
+      </div>
+      <div class="card floating-card">
+        <img src="ASSETS/serv2.jpeg" alt="Connecting Customers" loading="lazy">
+        <h3>Connecting Customers</h3>
+        <p>We foster meaningful relationships by understanding and responding to customer needs, building loyalty.</p>
+      </div>
+      <div class="card floating-card">
+        <img src="ASSETS/serv3.jpeg" alt="Social Media Services" loading="lazy">
+        <h3>Social Media Services</h3>
+        <p>We optimize your social presence with creative content and analytics to boost engagement and visibility.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feedback Section -->
+  <section id="feedback">
+    <h2>Customer Feedback</h2>
+    <div class="card-container">
+      <div class="card floating-card">
+        <img src="ASSETS/cust.jpeg" alt="Vishnu Prakash" loading="lazy">
+        <h3>Vishnu Prakash</h3>
+        <h5>CEO of Oquilix</h5>
+        <p>"Working with Reflect Media transformed our online presence. Innovative, results-driven, highly recommended!"</p>
+      </div>
+      <div class="card floating-card">
+        <img src="ASSETS/cust2.jpeg" alt="Sandeep P" loading="lazy">
+        <h3>Sandeep P</h3>
+        <p>"Extremely impressed with the professionalism and dedication of the team. A game-changer for our business!"</p>
+      </div>
+      <div class="card floating-card">
+        <img src="ASSETS/custtr.jpeg" alt="Shakir Hussain" loading="lazy">
+        <h3>Shakir Hussain</h3>
+        <p>"The team brought our ideas to life with creativity and skill. The final product exceeded expectations!"</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-container">
+      <div class="contact-info">
+        <ul>
+          <li><strong>Address:</strong> MG Road, Kochi, Kerala</li>
+          <li><strong>Email:</strong> reflectmediamarketing@gmail.com</li>
+          <li><strong>Phone:</strong> 07994157181</li>
+          <li><strong>Hours:</strong> Mon-Fri, 9 AM - 6 PM</li>
+        </ul>
+      </div>
+      <form action="https://formspree.io/f/mkgzejaq" method="POST">
+        <input type="text" name="name" placeholder="Name" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <textarea name="message" rows="5" placeholder="Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Reflect Media. All rights reserved.</p>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js" defer></script>
+</body>
+</html>
