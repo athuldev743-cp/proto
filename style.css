@@ -23,7 +23,7 @@ section, nav, footer {position:relative; z-index:1;}
 /* Hero Image & CEO Card */
 .hero-bg {flex:1; min-width:300px; display:flex; justify-content:center; position:relative; z-index:1;}
 .ceo-img-full {max-width:100%; border-radius:20px; box-shadow:0 0 25px rgba(0,255,255,0.3); display:block;}
-.hero-ceo {position:absolute; bottom:20px; left:50%; transform:translateX(-50%); display:flex; justify-content:center; z-index:3; width:auto; margin-top:10px;}
+.hero-ceo {position:absolute; bottom:20px; left:30%; transform:translateX(-50%); display:flex; justify-content:center; z-index:3; width:auto; margin-top:10px;}
 .ceo-card {background:rgba(0,0,0,0.6); backdrop-filter:blur(10px); border-radius:20px; padding:20px 25px; text-align:center; box-shadow:0 0 25px rgba(0,255,255,0.3); transition:transform 0.3s, box-shadow 0.3s; max-width:300px;}
 .ceo-card:hover {transform:translateY(-5px) scale(1.03); box-shadow:0 0 35px rgba(0,255,255,0.6);}
 .ceo-bio h3 {font-size:1.3rem; color:#00ffff; margin-bottom:5px;}
